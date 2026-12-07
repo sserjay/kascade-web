@@ -27,7 +27,7 @@ export default function DashboardMobileHeader() {
           </SheetTitle>
         </SheetHeader>
 
-        <nav className="flex flex-col gap-4 flex-1 px-4">
+        <nav className="flex flex-col flex-1">
           <Sidebar />
         </nav>
       </SheetContent>

@@ -18,7 +18,6 @@ import { signOut } from "@/lib/auth-client";
 import { toast } from "sonner";
 import { useRouter } from "next/navigation";
 import { User } from "../types/user.type";
-import { useQueryClient } from "@tanstack/react-query";
 
 interface Props {
   user: User;
@@ -26,8 +25,6 @@ interface Props {
 
 export function UserActions({ user }: Props) {
   const router = useRouter();
-
-  const queryClient = useQueryClient();
 
   const initials = user.name
     .trim()
@@ -45,8 +42,6 @@ export function UserActions({ user }: Props) {
         toast.error(error.message || "Failed to logout");
         return;
       }
-
-      queryClient.clear();
 
       router.replace("/");
       router.refresh();
