@@ -3,12 +3,15 @@ export const instant = false;
 import Container from "@/components/shared/container";
 import Logo from "@/components/shared/logo";
 import { ModeToggle } from "@/components/shared/mode-toggle";
+import { requireGuest } from "@/lib/session";
 
 interface Props {
   children: React.ReactNode;
 }
 
-export default function AuthLayout({ children }: Props) {
+export default async function AuthLayout({ children }: Props) {
+  await requireGuest();
+
   return (
     <div className="relative flex min-h-svh flex-col">
       {/* Background grid */}

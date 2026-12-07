@@ -24,8 +24,8 @@ export default function Sidebar() {
                 href={item.href}
                 className={cn(
                   "flex items-center gap-2.5 rounded-md px-3 py-2 text-sm transition-colors",
-                  "text-muted-foreground hover:bg-accent hover:text-foreground",
-                  isActive && "bg-accent font-medium text-foreground",
+                  "text-muted-foreground hover:bg-secondary hover:text-foreground",
+                  isActive && "bg-secondary font-medium text-foreground",
                 )}
               >
                 <Icon className="size-4.5" />

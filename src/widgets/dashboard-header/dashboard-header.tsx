@@ -10,7 +10,7 @@ interface Props {
 
 export default function DashboardHeader({ user }: Props) {
   return (
-    <header className="border-b">
+    <header className="border-b bg-sidebar">
       <div className="px-4 h-16 flex items-center justify-between gap-4">
         <div className="flex items-center gap-2">
           <DashboardMobileHeader />
