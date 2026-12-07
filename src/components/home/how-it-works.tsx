@@ -28,7 +28,7 @@ export default function HowItWorks() {
                   >
                     <Icon size={20} />
                   </div>
-                  <span className="block font-mono text-3xl text-secondary group-hover:text-foreground transition-colors font-semibold">
+                  <span className="block font-mono text-4xl text-secondary group-hover:text-foreground transition-colors font-semibold">
                     0{index + 1}
                   </span>
                 </div>

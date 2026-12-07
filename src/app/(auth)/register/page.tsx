@@ -18,11 +18,11 @@ export default function RegisterPage() {
       <div className="space-y-4">
         <p className="text-center text-xs text-muted-foreground">
           By creating an account, you agree to the{" "}
-          <Link href="/terms" className="text-primary">
+          <Link href="/terms" className="text-accent">
             Terms
           </Link>{" "}
           and{" "}
-          <Link href="/privacy" className="text-primary">
+          <Link href="/privacy" className="text-accent">
             Privacy Policy
           </Link>
           .

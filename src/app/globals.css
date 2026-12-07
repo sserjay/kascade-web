@@ -119,11 +119,11 @@
   --surface-subtle: #f0f1f3;
 
   /* Charts */
-  --chart-1: #6c63ff;
-  --chart-2: #16a085;
-  --chart-3: #4f44e2;
-  --chart-4: #ba1a1a;
-  --chart-5: #8b83ff;
+  --chart-1: oklch(0.54 0.21 277);
+  --chart-2: oklch(0.62 0.14 215);
+  --chart-3: oklch(0.7 0.16 75);
+  --chart-4: oklch(0.6 0.21 350);
+  --chart-5: oklch(0.62 0.16 155);
 
   /* Sidebar */
   --sidebar: #ffffff;
@@ -190,11 +190,11 @@
   --surface-subtle: #222733;
 
   /* Charts */
-  --chart-1: #8b83ff;
-  --chart-2: #2bc49a;
-  --chart-3: #a59eff;
-  --chart-4: #f87171;
-  --chart-5: #6c63ff;
+  --chart-1: oklch(0.72 0.14 277);
+  --chart-2: oklch(0.76 0.12 215);
+  --chart-3: oklch(0.82 0.14 80);
+  --chart-4: oklch(0.72 0.18 350);
+  --chart-5: oklch(0.76 0.15 155);
 
   /* Sidebar */
   --sidebar: #1a1e28;
